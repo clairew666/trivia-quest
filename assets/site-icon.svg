@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Trivia Quest icon">
+  <defs>
+    <linearGradient id="g" x1="10" x2="54" y1="8" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#facc15"/>
+      <stop offset="0.48" stop-color="#22c55e"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0b1020"/>
+  <path d="M18 20a14 14 0 0 1 27 5c0 9-9 11-10 18H27c1-10 9-11 9-18a6 6 0 1 0-12 0h-8a14 14 0 0 1 2-5Z" fill="url(#g)"/>
+  <circle cx="31" cy="50" r="4" fill="#f8fafc"/>
+</svg>

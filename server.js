@@ -347,14 +347,19 @@ function serveStatic(req, res) {
   });
 }
 
-const server = http.createServer((req, res) => {
+function appHandler(req, res) {
   if (req.url.startsWith("/api/")) {
     handleApi(req, res);
     return;
   }
   serveStatic(req, res);
-});
+}
 
-server.listen(port, () => {
-  console.log(`Trivia Quest frontend + backend running on port ${port}.`);
-});
+if (require.main === module) {
+  const server = http.createServer(appHandler);
+  server.listen(port, "127.0.0.1", () => {
+    console.log(`Trivia Quest frontend + backend running at http://127.0.0.1:${port}/`);
+  });
+}
+
+module.exports = appHandler;

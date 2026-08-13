@@ -4,7 +4,8 @@ const path = require("path");
 const crypto = require("crypto");
 
 const root = __dirname;
-const dataDir = path.join(root, "data");
+const isVercel = Boolean(process.env.VERCEL);
+const dataDir = isVercel ? path.join("/tmp", "trivia-quest-data") : path.join(root, "data");
 const dbPath = path.join(dataDir, "users.json");
 const port = Number(process.env.PORT || 4183);
 
@@ -354,6 +355,6 @@ const server = http.createServer((req, res) => {
   serveStatic(req, res);
 });
 
-server.listen(port, "127.0.0.1", () => {
-  console.log(`Trivia Quest frontend + backend running at http://127.0.0.1:${port}/`);
+server.listen(port, () => {
+  console.log(`Trivia Quest frontend + backend running on port ${port}.`);
 });

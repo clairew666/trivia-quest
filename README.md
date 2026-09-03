@@ -1,6 +1,6 @@
 # Trivia Quest Academy
 
-This project now uses both a frontend and a backend.
+This project uses both a frontend and a backend.
 
 - Frontend: `index.html`, `styles.css`, `app.js`
 - Backend: `server.js`
